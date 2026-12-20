@@ -1,0 +1,5 @@
+Application: UP Assist
+Version: 1.4.0
+Source revision: v1.4.0-macos-testing-2026-12-20
+Prepared: 2026-12-20
+Notes: v1.4.0 source plus macOS hotfix (shortcut fallback, native floating/Space behavior, version guards)

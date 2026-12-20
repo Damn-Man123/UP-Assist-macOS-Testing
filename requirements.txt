@@ -1,0 +1,12 @@
+PySide6-Essentials==6.12.0 ; sys_platform != "darwin"
+PySide6-Essentials==6.9.3 ; sys_platform == "darwin"
+shiboken6==6.12.0 ; sys_platform != "darwin"
+shiboken6==6.9.3 ; sys_platform == "darwin"
+Pillow==12.0.0
+httpx==0.28.1
+openai==2.26.0
+anthropic==0.84.0
+google-genai==1.66.0
+pywin32==311 ; sys_platform == "win32"
+keyring==25.7.0 ; sys_platform == "darwin"
+pyobjc-framework-Quartz==11.1 ; sys_platform == "darwin"
